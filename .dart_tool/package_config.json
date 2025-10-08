@@ -212,12 +212,6 @@
       "languageVersion": "3.3"
     },
     {
-      "name": "flutter_logs_yoer",
-      "rootUri": "file:///Users/nguyenanh/.pub-cache/hosted/pub.dev/flutter_logs_yoer-2.2.1",
-      "packageUri": "lib/",
-      "languageVersion": "3.3"
-    },
-    {
       "name": "flutter_plugin_android_lifecycle",
       "rootUri": "file:///Users/nguyenanh/.pub-cache/hosted/pub.dev/flutter_plugin_android_lifecycle-2.0.30",
       "packageUri": "lib/",
@@ -657,9 +651,9 @@
     },
     {
       "name": "zego_plugin_adapter",
-      "rootUri": "file:///Users/nguyenanh/.pub-cache/hosted/pub.dev/zego_plugin_adapter-2.13.12",
+      "rootUri": "file:///Users/nguyenanh/.pub-cache/hosted/pub.dev/zego_plugin_adapter-2.13.9",
       "packageUri": "lib/",
-      "languageVersion": "3.0"
+      "languageVersion": "2.16"
     },
     {
       "name": "zego_zpns",
@@ -674,7 +668,7 @@
       "languageVersion": "2.16"
     }
   ],
-  "generated": "2025-10-08T02:44:19.299959Z",
+  "generated": "2025-10-08T06:03:36.231093Z",
   "generator": "pub",
   "generatorVersion": "3.7.0",
   "flutterRoot": "file:///Users/nguyenanh/Develop/flutter_3.29.0",

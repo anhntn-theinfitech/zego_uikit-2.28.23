@@ -42,7 +42,7 @@ class ZegoSignalingPluginCore with ZegoSignalingPluginCoreEvent {
     return coreData.destroy(forceDestroy: forceDestroy);
   }
 
-  Future<void> reportCallEnded(ZegoSignalingPluginCXCallEndedReason endedReason, String uuid) async {
+  Future<void> reportCallEnded(CXCallEndedReason endedReason, UUID uuid) async {
     return coreData.reportCallEnded(endedReason, uuid);
   }
 

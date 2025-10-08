@@ -59,7 +59,7 @@ class ZegoUIKitSignalingPluginImpl
     return ZegoSignalingPluginCore.shared.uninit(forceDestroy: forceDestroy);
   }
 
-  Future<void> reportCallEnded(ZegoSignalingPluginCXCallEndedReason endedReason, String uuid) async {
+  Future<void> reportCallEnded(CXCallEndedReason endedReason, UUID uuid) async {
     return ZegoSignalingPluginCore.shared.reportCallEnded(endedReason, uuid);
   }
 

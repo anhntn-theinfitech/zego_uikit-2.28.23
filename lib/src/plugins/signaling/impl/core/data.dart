@@ -139,7 +139,7 @@ class ZegoSignalingPluginCoreData
     uninitAdvanceInvitationData();
   }
 
-  Future<void> reportCallEnded(ZegoSignalingPluginCXCallEndedReason endedReason, String uuid) async {
+  Future<void> reportCallEnded(CXCallEndedReason endedReason, UUID uuid) async {
     ZegoLoggerService.logInfo(
       'reportCallEnded, endedReason:$endedReason, uuid:$uuid',
       tag: 'uikit-plugin-signaling',

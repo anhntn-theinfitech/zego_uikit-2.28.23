@@ -86,7 +86,7 @@ mixin ZegoPluginCallKitService {
         .getCallkitPerformSetHeldCallActionEventStream();
   }
 
-  Stream<ZegoSignalingPluginCallKitActionEvent>
+  Stream<ZegoSignalingPluginCallKitSetMutedCallActionEvent>
       getCallkitPerformSetMutedCallActionEventStream() {
     return ZegoPluginAdapter()
         .signalingPlugin!
